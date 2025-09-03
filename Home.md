@@ -1,4 +1,4 @@
-# CoTrip: Collaborative Trip Planning Tool
+# 🗺️ CoTrip: Collaborative Trip Planning Tool
 
 **CoTrip** is a collaborative trip planning tool designed for university students who want to plan group travel more efficiently. Our project addresses common challenges in group trip planning, such as balancing different members’ preferences, managing budgets, and avoiding inefficiency caused by switching across multiple platforms.
 
