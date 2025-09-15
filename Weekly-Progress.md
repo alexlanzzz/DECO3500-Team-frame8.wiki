@@ -73,3 +73,4 @@ Haotian Wang focused on building the Home Screen and the "Create a New Trip" flo
 Yunze Lan developed the Trip Overview (My Journey) page, which displays all destinations that have been selected in the Destination Selection process:
 * Implemented Functionality to retrieve data from local storage and dynamically add the chosen destinations into the overview.
 * Ensured the page is consistent with the overall navigation structure, connecting smoothly with the Home Screen.
+<img width="327" height="710" alt="image" src="https://github.com/user-attachments/assets/d882387d-a188-4725-bb57-06ca3939a158" />
