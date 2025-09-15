@@ -42,3 +42,34 @@ Next step we will refine and beautify the prototype.
 
 The technical team has done some feasibility research. We decided to use Android Studio as the main development platform. An initial front-end demo has been created.
 
+# Week 7
+Zhuoheng worked on the Destination Selection, Destination Detail and Comment features this week:
+* Developing the Destination Selection page, implementing the left–right swipe interaction. The information of selected destination will be stored in local storage.
+* Connecting the page with the Google Places API to fetch information such as images, place names, descriptions, ratings, and addresses.
+* Building the Destination Detail page, which displays the API content and links to the comment submission page, allowing users to leave feedback on visited locations.
+* Designing and implementing the Comment Page, allowing users to write reviews on destinations, with support for submitting feedback after visits.
+
+One key issue Zhuoheng encountered was that the Google Places API does not provide reliable data on the average price per person for attractions. At the moment, He used a placeholder value of 50 for all locations. This limitation needs to be addressed in the future, either by finding an alternative data source or by refining how we display cost-related information.
+
+<img width="330" height="712" alt="image" src="https://github.com/user-attachments/assets/82fda9f6-799f-45e6-b958-786129e96133" />
+<img width="329" height="712" alt="image" src="https://github.com/user-attachments/assets/ddd4b5ef-894a-43da-ae1b-1c1b6556a2cb" />
+<img width="324" height="712" alt="image" src="https://github.com/user-attachments/assets/79f05a8f-096c-4ec5-af78-9ae8d532c241" />
+<img width="330" height="709" alt="image" src="https://github.com/user-attachments/assets/6b274fed-9656-492a-8510-51fed4736a6d" />
+<img width="327" height="707" alt="image" src="https://github.com/user-attachments/assets/e076d250-c87e-4bdc-9a2d-47ac36436079" />
+<img width="329" height="707" alt="image" src="https://github.com/user-attachments/assets/583741d3-c40a-453c-ba01-e29265d5051d" />
+<img width="327" height="706" alt="image" src="https://github.com/user-attachments/assets/ad76e0a3-aced-4a41-adab-286eb7410aba" />
+
+Haotian Wang focused on building the Home Screen and the "Create a New Trip" flow. What has been done:
+* Home Screen: displays recent trips, exploration suggestions, and access to the trip route view.
+* Designing the destination city selection as the first step in creating a trip.
+* Implementing the date selection (start date and end date) and privacy settings (Public, Friends, Private)
+* Creating the invite friends feature.
+* Linking his components with Destination Selection page, ensuring the workflow between starting a new trip and selecting destinations is seamless.
+<img width="332" height="711" alt="image" src="https://github.com/user-attachments/assets/b07b6c58-674b-4e2c-8a27-cb09f63bbefe" />
+<img width="329" height="707" alt="image" src="https://github.com/user-attachments/assets/daf4256b-8d63-4857-abfb-624ee28b3115" />
+<img width="327" height="708" alt="image" src="https://github.com/user-attachments/assets/d968a00d-8aa7-42c0-954d-c9ab9f235a14" />
+<img width="324" height="706" alt="image" src="https://github.com/user-attachments/assets/0b85bfca-49b2-496f-862c-0b3ff46d8b2a" />
+
+Yunze Lan developed the Trip Overview (My Journey) page, which displays all destinations that have been selected in the Destination Selection process:
+* Implemented Functionality to retrieve data from local storage and dynamically add the chosen destinations into the overview.
+* Ensured the page is consistent with the overall navigation structure, connecting smoothly with the Home Screen.
