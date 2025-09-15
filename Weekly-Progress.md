@@ -78,3 +78,16 @@ Yunze Lan developed the Trip Overview (My Journey) page, which displays all dest
 <img width="435" height="654" alt="image" src="https://github.com/user-attachments/assets/8f011502-9bbd-4f78-b5b6-61eeb5e1365d" />
 <img width="427" height="662" alt="image" src="https://github.com/user-attachments/assets/ea97cd46-5a75-418e-958b-6cb86e922506" />
 
+Mertina worked on the Trip Overview （My Journey） and Timeline pages this week：
+* Creating a timeline interface that lists destinations by time (e.g., “8:00 am City Botanic Garden”), with options for users to add comments after visiting.
+* Developing the map view, where all selected destinations are displayed and automatically connected by route lines.
+* Ensuring that the map dynamically updates when new destinations are added, providing a visual overview of the journey.
+Mertina mentioned some uncertainty about whether to continue building with React or to migrate the code into Android Studio or JavaScript. At this stage, images for the timeline items have not yet been added, and further UI polishing is needed.
+<img width="1170" height="2532" alt="Weixin Image_20250916094718_726" src="https://github.com/user-attachments/assets/348b744f-5118-4873-8dae-880ddd8e537f" />
+<img width="361" height="781" alt="image" src="https://github.com/user-attachments/assets/6f1eed88-9639-4b78-8219-048416e56395" />
+<img width="360" height="781" alt="image" src="https://github.com/user-attachments/assets/b8d10938-c5d6-4ced-b243-9c8f841c86e5" />
+
+Both Yunze Lan and Mertina Xie worked on versions of the Trip Overview page, leading to duplicated work. This revealed a lack of transparency and communication within the team. The overlap highlighted the need to coordinate tasks more clearly and ensure everyone is aware of each member’s responsibilities.
+
+
+
