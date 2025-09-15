@@ -33,3 +33,17 @@ Haotian, Yunze and I discussed potential interaction types and user flows. We we
 # Week 6
 I independently created the first version of our prototype and then integrated it with the user flow that Haotian had designed. We evaluated how well the interface aligned with the flow and to identify potential gaps. Through our discussion, we assessed which functions should be retained in the prototype and which ones required refinement or removal. Next step I will refine the prototype based on our discussion. I release the pages to our technical team, so they might start to develop some function based on the design.
 <img width="1574" height="1390" alt="image" src="https://github.com/user-attachments/assets/f3aa33fc-2714-4eaf-b759-78364e09bb6f" />
+
+# Week 7
+This week, I focused on developing the Destination Selection page. I implemented the left-right swipe interaction and connected it with the Google Places API to fetch key information such as images, place names, descriptions, ratings, and addresses. I also built the Destination Detail page, integrating the same API content and linking it to a Comment submission page, so users can leave feedback on locations. The information of the selected places will be stored in local storage.
+
+One key issue I encountered was that the Google Places API does not provide reliable data on the average price per person for attractions. At the moment, I used a placeholder value of 50 for all locations. This limitation needs to be addressed in the future, either by finding an alternative data source or by refining how we display cost-related information.
+
+<img width="330" height="712" alt="image" src="https://github.com/user-attachments/assets/82fda9f6-799f-45e6-b958-786129e96133" />
+<img width="329" height="712" alt="image" src="https://github.com/user-attachments/assets/ddd4b5ef-894a-43da-ae1b-1c1b6556a2cb" />
+<img width="324" height="712" alt="image" src="https://github.com/user-attachments/assets/79f05a8f-096c-4ec5-af78-9ae8d532c241" />
+<img width="330" height="709" alt="image" src="https://github.com/user-attachments/assets/6b274fed-9656-492a-8510-51fed4736a6d" />
+<img width="327" height="707" alt="image" src="https://github.com/user-attachments/assets/e076d250-c87e-4bdc-9a2d-47ac36436079" />
+<img width="329" height="707" alt="image" src="https://github.com/user-attachments/assets/583741d3-c40a-453c-ba01-e29265d5051d" />
+<img width="327" height="706" alt="image" src="https://github.com/user-attachments/assets/ad76e0a3-aced-4a41-adab-286eb7410aba" />
+
