@@ -73,4 +73,8 @@ Haotian Wang focused on building the Home Screen and the "Create a New Trip" flo
 Yunze Lan developed the Trip Overview (My Journey) page, which displays all destinations that have been selected in the Destination Selection process:
 * Implemented Functionality to retrieve data from local storage and dynamically add the chosen destinations into the overview.
 * Ensured the page is consistent with the overall navigation structure, connecting smoothly with the Home Screen.
-<img width="327" height="710" alt="image" src="https://github.com/user-attachments/assets/d882387d-a188-4725-bb57-06ca3939a158" />
+* Replaces the static map placeholder with a dynamic Google Map showing journey locations. 
+* Implements geocoding, caching, and error handling for map display. Updates related styles and manages map state using React hooks.
+<img width="435" height="654" alt="image" src="https://github.com/user-attachments/assets/8f011502-9bbd-4f78-b5b6-61eeb5e1365d" />
+<img width="427" height="662" alt="image" src="https://github.com/user-attachments/assets/ea97cd46-5a75-418e-958b-6cb86e922506" />
+
