@@ -92,7 +92,9 @@ Both Yunze Lan and Mertina Xie worked on versions of the Trip Overview page, lea
 # Week 8
 **Haotian Wang & Zhuoheng Huang**
 * Reorganised the research findings into a clear function design, linking concepts directly with design features.
-* Structured the documentation so that functions are tied to their research basis, ensuring the team can clearly explain the design rationale without needing to search for references during presentations.
+* Structured the documentation so that functions are tied to our research basis, ensuring the team can clearly explain the design rationale without needing to search for references during presentations.
+<img width="3525" height="1811" alt="DECO 3500_2" src="https://github.com/user-attachments/assets/8c17c123-dddc-4e42-a67c-dff7e7f44ced" />
+<img width="5953" height="2826" alt="DECO 3500" src="https://github.com/user-attachments/assets/1d3425ec-cca7-4e5c-b79c-138cb0bed02d" />
 
 **Ernest Liang**
 * Developed the Agreement Page.
