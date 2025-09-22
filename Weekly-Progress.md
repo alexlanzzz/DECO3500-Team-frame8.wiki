@@ -89,5 +89,19 @@ Mertina mentioned some uncertainty about whether to continue building with React
 
 Both Yunze Lan and Mertina Xie worked on versions of the Trip Overview page, leading to duplicated work. This revealed a lack of transparency and communication within the team. The overlap highlighted the need to coordinate tasks more clearly and ensure everyone is aware of each member’s responsibilities.
 
+# Week 8
+**Haotian Wang & Zhuoheng Huang**
+* Reorganised the research findings into a clear function design, linking concepts directly with design features.
+* Structured the documentation so that functions are tied to their research basis, ensuring the team can clearly explain the design rationale without needing to search for references during presentations.
+
+**Ernest Liang**
+* Developed the Agreement Page.
+* Initially faced challenges debugging due to the complexity of data being passed from other pages.
+* Rewrote parts of the data structure to simplify the process, and successfully implemented the page’s functionality.
+
+**Zhuoheng Huang**
+* Adjusted the API integration due to the risk of the API key being misused.
+* Temporarily replaced live API calls with mock data, enabling stable functionality testing without exposing sensitive keys.
+
 
 
