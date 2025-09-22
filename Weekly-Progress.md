@@ -104,6 +104,11 @@ Both Yunze Lan and Mertina Xie worked on versions of the Trip Overview page, lea
 **Zhuoheng Huang**
 * Adjusted the API integration due to the risk of the API key being misused.
 * Temporarily replaced live API calls with mock data, enabling stable functionality testing without exposing sensitive keys.
+* Added navigation button in agreement page to make sure the smooth navigation.
+* exported the confirmed destination to local storage.
+<img width="331" height="706" alt="image" src="https://github.com/user-attachments/assets/ce508cf1-dc25-4366-8f40-7f54c56bbe7c" />
+<img width="325" height="710" alt="image" src="https://github.com/user-attachments/assets/36ae4d95-7247-4d36-ba65-d2aeedfd9884" />
+
 
 
 
