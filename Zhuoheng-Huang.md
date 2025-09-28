@@ -51,3 +51,6 @@ One key issue I encountered was that the Google Places API does not provide reli
 This week, my main responsibility was to help reorganise our research findings into a structured function design. By linking each feature directly to the concepts and evidence from our earlier studies, I realised how much easier it became to explain our design rationale in a clear and convincing way. This process also gave me a deeper appreciation of the importance of grounding design decisions in research, rather than treating functions as isolated ideas.
 
 On the technical side, I had to deal with the risk of our Google Places API key being misused. To protect the project, I temporarily replaced live data with mock data for testing. While this limited the realism of our prototype, it also ensured stability and allowed us to continue development without interruption. This experience reminded me that technical reliability and security are just as crucial as design creativity. I learned that sometimes we need to make pragmatic compromises, and I now see how mock data can be a useful tool for early-stage testing before full integration.
+
+# Week 9
+Added a chat feature in map view. So the teammates can communicate to each other during their trip.
