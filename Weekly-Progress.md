@@ -109,6 +109,13 @@ Both Yunze Lan and Mertina Xie worked on versions of the Trip Overview page, lea
 <img width="331" height="706" alt="image" src="https://github.com/user-attachments/assets/ce508cf1-dc25-4366-8f40-7f54c56bbe7c" />
 <img width="325" height="710" alt="image" src="https://github.com/user-attachments/assets/36ae4d95-7247-4d36-ba65-d2aeedfd9884" />
 
-
+# Week 9
+**Zhuoheng Huang**
+* Implemented the Trip Chat feature, allowing users to communicate in real time during the journey.
+* Integrated chat into the map interface, so members can check routes while messaging.
+* The chat supports continuous updates, keeping all participants aligned on plans and adjustments during the trip.
+* This feature is supported by grounding in communication (Clark & Brennan, 1991), ensuring group members can quickly establish mutual understanding while travelling. It aligns with findings from CollaboPlanner (Tokunaga, Marlow, & Carter, 2018), which showed that visible, shared communication channels encourage discussion and reduce barriers. It also addresses challenges identified in groupware research (Grudin, 1994), by embedding communication directly into the planning tool, avoiding fragmentation across multiple apps.
+<img width="652" height="1424" alt="Weixin Image_20250924132219_816_209" src="https://github.com/user-attachments/assets/4b4b60d2-c03c-4d9d-b282-723537e9d4b2" />
+<img width="656" height="1420" alt="Weixin Image_20250924132219_817_209" src="https://github.com/user-attachments/assets/46fcdd34-d3bb-4312-b0af-ec200a22b4b3" />
 
 
