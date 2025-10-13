@@ -142,6 +142,9 @@ Both Yunze Lan and Mertina Xie worked on versions of the Trip Overview page, lea
 * Added the trip sharing function on the Summary Page, enabling users to share their completed journey via multiple platforms such as Facebook, Twitter, Instagram, WhatsApp, Email, and direct links.
 * Worked on the final poster, which is now about 90% complete. The remaining task is to integrate the Evaluation results section before the trade show.
 * Prepared the scenarios for the walkthrough evaluation.
+<img width="326" height="709" alt="image" src="https://github.com/user-attachments/assets/9cab1172-eeb8-43c3-bb50-6b00a572aaeb" />
+<img width="322" height="703" alt="image" src="https://github.com/user-attachments/assets/975e4ba8-742e-4e49-b47b-3d3ea10e97a6" />
+<img width="334" height="590" alt="image" src="https://github.com/user-attachments/assets/b3d4ade4-a276-42f0-a4e6-6600236acebc" />
 
 **Mertina Xie**
 * Updated the route filter system, allowing users to choose between different navigation modes such as Scenic Route, Fastest Route, and Explore Mode.
