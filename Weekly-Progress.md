@@ -118,4 +118,37 @@ Both Yunze Lan and Mertina Xie worked on versions of the Trip Overview page, lea
 <img width="652" height="1424" alt="Weixin Image_20250924132219_816_209" src="https://github.com/user-attachments/assets/4b4b60d2-c03c-4d9d-b282-723537e9d4b2" />
 <img width="656" height="1420" alt="Weixin Image_20250924132219_817_209" src="https://github.com/user-attachments/assets/46fcdd34-d3bb-4312-b0af-ec200a22b4b3" />
 
+# Week 10
+**Haotian Wang**
+* Designed and implemented a social mini-game to be placed before the Agreement Page.
+* The game allows users to pick activities together (e.g., relaxing, taking photos, meeting locals, exploring the area) and visually shows their progress and choices.
+* The feature encourages lightweight social engagement and collaboration before finalising trip decisions, helping users to warm up and better understand each other’s preferences.
+<img width="535" height="882" alt="d5006eee3d84b276862d068250839f6b" src="https://github.com/user-attachments/assets/987d704a-4a6e-4a8f-bc1c-4043c09fc2b5" />
 
+**Yunze Lan**
+* Added time data for each destination and stored it in local storage, allowing the map page to access and display scheduled times for all trip stops.
+* Developed the Trip Summary page, which presents an overview of the trip after completion. The page includes statistics such as total travel time, number of stops, and key highlights.
+* Designed the initial layout for the summary interface, featuring sections like “Time Together”, “Longest Day”, and “Highlights”, to make the experience more reflective and narrative-driven.
+<img width="907" height="899" alt="eb9a9b8ed2cfdb5c757d6d381679c5bb" src="https://github.com/user-attachments/assets/0b8453c4-421f-47cb-a874-2623b05c00ff" />
+
+**Ernest Liang**
+* Enhanced the discussion section of the Agreement Page by adding a set of prompt messages that users can choose from when expressing opinions.
+* These prompts include common expressions such as “I’ve always wanted to visit here!”, “Not really interested in this one”, “Seems a bit too far for us”, and “The cost is a bit too high.”
+* The goal of this feature is to reduce hesitation and communication barriers, helping users articulate their thoughts more easily during group decision-making.
+<img width="329" height="161" alt="image" src="https://github.com/user-attachments/assets/02faf88e-5a19-4ff5-844a-747667c33603" />
+
+**Zhuoheng Huang**
+* Implemented the teammate selection function on the My Journey page, allowing users to decide which participants are joining each destination. This completes a feature that was previously designed but not implemented. This feature was developed in response to insights from previous user research, where several participants mentioned difficulties in balancing conflicting preferences among group members. By enabling selective participation for each stop, the system provides a more flexible and inclusive way to manage group travel decisions.
+* Added the trip sharing function on the Summary Page, enabling users to share their completed journey via multiple platforms such as Facebook, Twitter, Instagram, WhatsApp, Email, and direct links.
+* Worked on the final poster, which is now about 90% complete. The remaining task is to integrate the Evaluation results section before the trade show.
+* Prepared the scenarios for the walkthrough evaluation.
+
+**Mertina Xie**
+* Updated the route filter system, allowing users to choose between different navigation modes such as Scenic Route, Fastest Route, and Explore Mode.
+* Added real-time member location display, showing where each participant is currently positioned on the map.
+* Implemented a timeline-based location order, ensuring that destinations are displayed in chronological order according to their scheduled times.
+<img width="617" height="207" alt="e002950c82008e1909cb5f79321d53e5" src="https://github.com/user-attachments/assets/b2b8b004-e4a3-4c8c-a15f-e533cc7b55df" />
+<img width="566" height="990" alt="65750f2682ea93546c419421f51a8492" src="https://github.com/user-attachments/assets/d302da0e-dd7e-4c7d-9fd0-bfd09ba9732e" />
+
+**Next Step**
+All core system functions have been implemented and integrated successfully. The next step is to conduct the evaluation, where every team member will participate in testing, collecting feedback, and analysing the results.
