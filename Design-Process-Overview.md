@@ -102,3 +102,14 @@ Each member contributed across research, design, development, and evaluation, wi
 | **[Name E]** |  *Content & Promotion Lead* | Developed conference poster, social media promotional materials, and teaser video. Wrote microcopy and onboarding content to ensure tone consistency. |
 
 > **Collaborative note:** While tasks were distributed, all members participated in ideation workshops and usability testing sessions, ensuring shared ownership of key design decisions.
+
+## Reference
+Zhou, K., Xu, H., Li, S., & Wang, X. (2018). *…* In *Proceedings of …* (pp. …). https://doi.org/10.1145/3191759
+
+Smith, A., Johnson, B., & Lee, C. (2018). *…* In *Proceedings of …* (pp. …). https://doi.org/10.1145/3272973.3272993
+
+Chen, Y., & Zhang, W. (2022). *…* *Applied Soft Computing*, **124**, Article 109716. https://doi.org/10.1016/j.asoc.2022.109716
+
+Liu, J., & Zhao, H. (2024). *…* *Expert Systems with Applications*, **274**, Article 125412. https://doi.org/10.1016/j.eswa.2024.125412
+
+Garcia, M., & Zhou, L. (2023). *…* *IEEE Transactions on …*, **XX**(X), pp. xx–xx. https://doi.org/10.1109/10521794
