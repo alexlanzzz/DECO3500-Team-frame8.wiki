@@ -12,7 +12,6 @@
   1. `npm install`
   2. `npm start` → opens `http://localhost:3000`
   3. Optional: add `REACT_APP_GOOGLE_MAPS_API_KEY` and `REACT_APP_GOOGLE_PLACES_API_KEY` to `.env` for full map features
-<img width="891" height="1220" alt="mapview" src="https://github.com/user-attachments/assets/b882674a-7587-4271-9efa-30de66891924" />
 
 - **Login**: Not required. Reset demo data with `localStorage.clear()` in the browser console.
 
