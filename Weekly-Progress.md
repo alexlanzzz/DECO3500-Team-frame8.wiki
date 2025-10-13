@@ -128,7 +128,7 @@ Both Yunze Lan and Mertina Xie worked on versions of the Trip Overview page, lea
 **Yunze Lan**
 * Added time data for each destination and stored it in local storage, allowing the map page to access and display scheduled times for all trip stops.
 * Developed the Trip Summary page, which presents an overview of the trip after completion. The page includes statistics such as total travel time, number of stops, and key highlights.
-* Designed the initial layout for the summary interface, featuring sections like “Time Together”, “Longest Day”, and “Highlights”, to make the experience more reflective and narrative-driven.
+* Designed the initial layout for the summary interface, featuring sections like “Time Together”, “Longest Day”, and “Highlights”, to make the experience more reflective and narrative-driven. This idea builds on Sigala (2010)'s findings that emotional reflection and personalisation enhance user engagement and satisfaction.
 <img width="907" height="899" alt="eb9a9b8ed2cfdb5c757d6d381679c5bb" src="https://github.com/user-attachments/assets/0b8453c4-421f-47cb-a874-2623b05c00ff" />
 
 **Ernest Liang**
