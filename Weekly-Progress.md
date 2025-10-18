@@ -155,3 +155,186 @@ Both Yunze Lan and Mertina Xie worked on versions of the Trip Overview page, lea
 
 **Next Step**
 All core system functions have been implemented and integrated successfully. The next step is to conduct the evaluation, where every team member will participate in testing, collecting feedback, and analysing the results.
+
+# Week 11
+This week we conducted CoTrip Walkthrough Evaluation. The aim was to assess the social and mobile concepts in our prototype, especially how well our prototype supports collaboration, communication, and decision-making in mobile context.
+
+### Scenario 1 — Individual Preference Selection (Swiping Cards)
+**Goal: **Observe how users interpret personal progress before collaboration begins.
+**Setup: **Participant swipes through cards to pick preferred destinations.
+**Prompt:**
+“Please swipe through and select a few places you’d like to visit. Imagine that your teammates are doing the same thing separately right now.”
+**Follow-up Questions (optional):**
+“If the system displayed your teammates’ selected spots before you begin, would that make it easier to coordinate or bias your own choices?”
+“Would you want to see others’ choices in real time, or later as a summary?”
+
+### Scenario 2 — Choose Activity (Visible Collaboration Point)
+**Goal: **Evaluate awareness and coordination through synchronous visibility.
+**Setup: **Show activity-selection page where the user can see teammate icons and progress (e.g., “Friend D + You”).
+**Prompt:**
+“Now it’s your turn to choose an activity. You can see that your teammate has already selected one.”
+**Follow-up Questions (optional):**
+“Would seeing your teammate’s progress earlier make the experience feel more collaborative, or more competitive?”
+“When you see that your teammate has already made a choice, how does that make you feel — more motivated, or more pressured?”
+
+### Scenario 3 — Agreement Page (Conflict & Confirmation)
+**Goal: **Test how users identify and resolve asynchronous disagreements.
+**Setup: **Show Agreement screen with “Confirmed” and “Not Confirmed” tabs.
+**Prompt:**
+“Imagine you just logged in and saw these updates from your teammates. Please go through the items and decide what you’d like to confirm, reject, or comment on.”
+**Follow-up Questions (optional):**
+“Do you feel that the everyone-must-agree rule helps your team collaborate better, or does it make decision-making slower or more complicated? What’s your thought?”
+
+### Scenario 4 — Reviewing Plan History (Version Awareness)
+**Goal:** Understand whether users can reconstruct the evolution of a shared plan.
+**Setup: **Show the Travel Plan History panel
+**Prompt:**
+“You open the trip plan and notice there’s a new version. Explore the history and try to understand what changed.”
+**Follow-up Questions (optional):**
+“When you see this version history, does it make you feel more aware of your teammates’ activities — or more confused about what’s going on?”
+“Does this kind of ‘activity trace’ make you feel closer to your teammates, or more detached?”
+“How much do you think you need to know about every small change other people make?”
+
+### Scenario 5 — Map & Chat (Location + Presence Awareness)
+**Goal:** Evaluate how spatial context and communication integrate.
+**Setup: **Show map with teammate avatars and open the chat overlay.
+**Prompt:**
+“Imagine your teammate is currently in Brisbane and has just sent this message. Please respond or take any action you think is appropriate.”
+**Follow-up Questions (optional):**
+“How does seeing your teammate’s live location or movement make you feel — more connected, or more monitored?”
+“Would you want to keep this kind of real-time visibility on all the time, or only in specific situations?”
+“If you were travelling in different cities, how might this feature change the way you coordinate?”
+
+### Scenario 6 — Trip Summary & Sharing (Social Visibility & Audience Awareness)
+**Goal: **To explore how users perceive social visibility, self-presentation, and audience boundaries when sharing collaborative trip summaries on social platform or with friends.
+**Setup: **Show the summary screens, and click the share button.
+**Prompt:**
+“These are automatically generated trip summaries from your journey. The summary can be shared.”
+**Follow-up Questions (optional):**
+“What motivates you to share (or not share) these summaries?”
+“Would you prefer to have control over what is included before sharing?”
+
+**Summary Questions (optional):**
+“Throughout the trip-planning process, did you feel that your personal preferences were acknowledged and respected by the system and by your teammates’ actions?”
+
+## Here is the feedback for our prototype
+### scenario 1
+**feedback：**
+**1. Lack of Clarity on Selection Purpose**
+* Observation: The user was initially confused about the goal of the selection process. The header says "Brisbane," but the first card was a specific "Sunnybank Hotel."
+* User's Thought Process: "What am I selecting right now? Am I choosing the final hotel for our Brisbane trip? Or am I just indicating a preference for a type or style of place, which the system will use to make a final recommendation later?"
+* Suggestion: Implement clearer subheadings to manage user expectations. For example, adding a title like "Choose potential stays" or "What's your accommodation style?" would provide much-needed context for the user.
+**2. Unclear UI Interactivity and Missing Features**
+* Non-Clickable Labels: The user attempted to tap the "Not interested" and "Interested" text labels at the bottom of the screen, assuming they were buttons. They discovered the labels are purely informational text, which was not immediately obvious.
+* No "Undo" Function: The user expressed significant concern about making a mistake. "What if I accidentally swipe the wrong way on a place I love?" The lack of an Undo button for an irreversible action like this creates anxiety and lowers user confidence. Adding this feature would provide a crucial safety net.
+**3. Abrupt Content Transitions and Confusing Wording**
+* No Category Indication: The user felt disoriented when the card content suddenly switched from hotels to restaurants without any transition or warning. This created confusion: "Are we choosing food now? How many are we supposed to pick? What category is next after this?"
+* Misleading Confirmation Text: In a group travel context, the confirmation text "Added to your trip" feels too definitive and authoritative. It made the user feel as though their single swipe was making a final decision for the entire group, which created pressure and a hesitation to swipe "Interested."
+**4. Lack of Social Context and Group Dynamics**
+* An Isolated Experience: The user felt the process was "lonely" because it lacked any social element. They were unable to see their friends' choices or preferences.
+* Desire for Social Cues: The user strongly wished for features that would show social context, such as a small indicator on the card saying, "3 of your friends also liked this." This would make the experience more engaging and collaborative.
+Strong Opposition to Pre-Selection Bias: The user was adamant that they should not see their teammates' choices before making their own selections.
+* Reasoning: "If I see that my friends have all picked an expensive option, I might feel social pressure to agree with them to avoid being the odd one out, even if I personally prefer a cheaper alternative."
+* Ideal Flow: The user proposed a "Blind Vote First, Reveal Second" model. Each person should first go through the selection process independently and without bias. Afterward, the app should present a summary page that highlights the overlaps and common preferences among the group. This allows for honest individual input followed by effective group collaboration.
+
+** (What to Keep and Build Upon)**
+* Intuitive Core Interaction: The swipe-left/swipe-right mechanic requires zero learning curve. It's fast, fluid, and satisfying.
+* Visual-First Design: Prioritizing large images is the right choice. It allows for quick, emotional decision-making, which is perfect for this stage of planning.
+* Clear Progress Indicator: The "X/20" counter is a small but critical feature that manages user expectations and motivates them to complete the task.
+* Excellent Content Variety: The mix of accommodations, dining, and activities demonstrates the app's comprehensive value proposition from the very beginning.
+
+### Scenario 2
+**Feedback**
+1. The turn-based activity selection felt like a fun and engaging way to collaborate in real time.
+2. Requiring everyone to be online at the same time seemed unnecessary. Asynchronous contribution could maintain progress flexibility and reduce coordination pressure. I think the system could define different planning phases? For example, once everyone finishes swiping, the plan could automatically transition into a to-do list createtion state.
+3. When selecting activities based on locations, additional contextual details or short recommendations would help me make more informed decisions.
+4. When selecting activities based on locations, it might be more interesting not to see which location is being chosen. This brings surprise and fun. (I know it conflicts with the previous point, I just think it can be fun)
+5. I think seeing my teammates making a decision is more motivated. I wouldn’t say I feel stressful.
+
+**Analysis**
+* The turn-based interaction successfully creates a sense of shared presence and lively group engagement.
+Switch to a asynchronous interaction. Introduce a phase-based transitions to allow flexible participation while keeping collective progress visible.
+* Offer access to the location detail page or provide recommendation for the activities.
+* Create a new “game mode” option for teams: allow teams to toggle whether they can see which locations or activities others have selected. Hiding choices might add surprise, curiosity, and playful competition to the collaboration process.
+
+### Scenario 3
+**Feedback**
+1. The Confirmed / Not Confirmed separation made it easy to notice which destinations still lacked full agreement. The red and green headers clearly communicated status at a glance.
+2. The “everyone-must-agree” rule felt fair but sometimes restrictive. When one teammate hadn’t voted yet, progress stalled even if others already confirmed. A threshold-based rule like “3 of 4 agree” might keep momentum.
+3. The lightweight comment area and quick phrases (“Too far”, “Too expensive”) lowered the barrier to give feedback, but since comments aren’t synced across devices, I wasn’t sure if others would actually see them.
+4. Switching between the two tabs caused me to momentarily lose context about which locations I had just acted on; a small transition cue or a summary counter would help me track decisions.
+5. I appreciated seeing my own confirmations instantly update to the Confirmed tab—it gave a sense of closure—but I wished I could also preview others’ reasons to understand group sentiment.
+6. The page encouraged reflection rather than impulse; asynchronous disagreement resolution worked well conceptually, though lack of live updates limited collaboration realism.
+
+**Analysis**
+* The Agreement Page effectively visualises group consensus and exposes unresolved conflicts through the Confirmed / Not Confirmed tabs, fulfilling its goal of highlighting asynchronous disagreements.
+* However, the strict “everyone-must-agree” logic—hard-coded to total participant count—can slow convergence. Introducing a configurable threshold or visual indicator of partial consensus (e.g., 3 / 4 agreed) would make decision-making smoother.
+* The built-in quick-comment feature successfully supports low-effort communication, aligning with asynchronous-collaboration theory, but needs persistent or shared storage to convey peer awareness.
+* Improving continuity between tabs (context memory) and adding feedback visibility would enhance collective confidence and speed of resolution.
+
+### Scenario 4
+**Feedback**
+1. Fun/Interesting way to present past travels
+I think this page and presentation is a good option to give the users an option to view their past travels in a timeline fashion, and it feels satisfying to literally look back on my past plan iterations in a neat, chronological order.
+2. Better separation or a Larger Overview would be appreciated
+As the page is right now, the cards themselves are quite big, and I need to scroll down for quite a bit before I reach the next phase/version of a trip plan, which can get confusing or frustrating when trying to compare plan versions as a whole. I think each plan version could be condensed into a card for easier comparison, or the current location cards could be shrunk, or just give us a way to shrink the view to take in more at a time.
+3. Would be nice/better to have more information on the page for each major event/trip
+The cards and all are nice, but I would appreciate if more details could be given on each card or on the background of the page. This could include highlighted comments from the discussions, locations/topics that were voted out, etc. This makes the reasoning behind certain decisions and plans much more easy to inspect and understand in the future when looking back and consulting these records.
+4. Needs another, faster way to navigate & go across the page
+Literally scrolling through the records was fun, but given how many events there were it became a bit tiresome after a while. A feature should probably be added for convenience to allow users to navigate the page faster and better, like a separate draggable bar, or a date picker. 
+5. Would appreciate ability to add my own notes to the journey page
+Allowing users to add their own comments or notes here only feels natural, and I think it would be an excellent feature to finish this section off with. These could just be simple Post-It style notes on the side of a card/plan label, and allowing users to leave their thoughts in simple notes or comments in this journey overview page will make looking back and analysis a lot better, and customizable.
+
+**Analysis**
+* The “My Journey” section is a relatively satisfying and satisfactory way to present the user’s past travel plans, in an interesting and eye-catching manner
+* Given the purpose of this page is to allow users to view and see their past plans, more information and context can & should be given that could inform them better on the reasons & circumstances past decisions were made, for them to learn from. Like discarded events, the results of votes, important comments/messages in their discussions, etc.
+* The page needs a better, faster way to navigate. This can be achieved by redesigning the UI to make the locations smaller, able to fit more on the screen and being presented in a way to make them more comparable, or an enhanced page navigation method like a smaller & more convenient master slider to quickly traverse the page, or a date input to allow users to jump to a specific record or time.
+* We can/should allow users to add their own notes or additions to the timeline, to allow them more convenience in both making commenting easy as well as expediting analysis thought processes, but also to give them another way to interact with the page, and thus give them a sense of control and personalization over viewing, comparing and pondering about their past travel plans
+
+
+### Scenario 5
+**Feedback:**
+1.Clear Trip Structure through Time Labels
+I like how the map clearly shows all planned destinations with time labels. It gives me a strong sense of structure — I can easily see where I am in the trip and what’s coming next.
+2.Reduced Anxiety through Live Teammate Avatars
+The live teammate avatars are really helpful. When we are not together, I can still see where everyone is, which makes me feel less anxious and more connected. I can easily find them after we finished different scenes and want to gather together again. Also we won’t be afraid of getting lost anymore. 
+3.Natural Integration of Chat and Map
+The chat overlay works okay with the map, it feels natural to send a message while seeing everyone’s positions, I don’t need to get out to another chating app to send message to my friends. However, I think I might prefer chating in daily chating apps, rather than in this map page. And the only need of chating in this map page might be just seeing where each other are at, but chatting here might not be neccessary.
+4.Limited Usefulness of Route Filters
+The filters for “Fastest Route”, “Scenic Route”, and “Free Route” look nice, but I didn’t find them very useful during the trip. When I’m in a hurry or I don’t know whether I have time for the next stop, I don’t really have time to switch between route types. And I might not know how to take buses there, or drive a more scenic route. I prefer to get to next stop faster and on time.
+5. Need for Travel Mode and Timing Support
+In real travel situations, I might feel stressed about timing — for example, if I’m behind schedule or don’t know which bus to take to the next location. Having the route visible helps, but I would also want some travel mode suggestions or timing guidance.
+
+**Analysis:**
+* Overall, the feature successfully creates a sense of awareness and coordination between teammates. Seeing everyone’s live positions reduces uncertainty and builds group presence, especially when members are at different places.
+* The timeline and route visualization make the plan feel concrete and easy to follow. However, route filters might not be meaningful when users are short on time or focused on reaching the next stop. Adding contextual travel tips — like transport mode, estimated duration, or real-time traffic — could make the experience less stressful and more actionable.
+* Also, the chat maybe can just be simple chat box, or simpler function like adding an emoji to friends’ current location, letting they know we are good right now, etc. But it’s okay at this point, we can still leave quick messages in the chat box, but for real communication I prefer to use our own chatting app.
+
+### Scenario 6
+**Feedback**
+I really like the idea of having a final summary — it gives a nice sense of closure after the trip. Being able to share it on social media makes it feel more complete and meaningful.
+It looks like a static dashboard right now. May be a vertical scroll where things animate as I move down the page, or a left/right swipe to flip through would be better.
+It would be amazing to have a route replay feature, where the route line moves across the map showing all the places we’ve been, it kind of lika Google Maps Timeline. I think that would look really cool, and honestly, that kind of visual might motivate me to share it on social media.
+Yeah, I’d also appreciate having more control over what gets shared, just like I can select which section to show in Apple Health.
+Once the 10 selection is completed, the page doesn’t jump to the bottom for me to click the next step, which makes me confused.
+It’s great that I can see the list below, so that I can decide other activities based on that.
+
+**Analysis**
+* The summary page effectively motivates user to share the experience, but its current layout could be made more dynamic and engaging. We should reframe the summary layout as a story-like sequence.
+* Build a travel route replay feature that visualises all visited locations and the path on a map.
+* We should allow users to control what’s included in the shared summary, which would enhance privacy awareness and trust.
+* After completing all 10 selections, the page should automatically scroll to the buttom to show the button for the next step to improve flow and reduce confusion. The to-do list review page might not be necessary. We can edit to-do list directly in the selection page.
+
+## Evaluation Summary and Future Directions
+Evauation Summary and Future Directions
+To evaluate CoTrip as a social and mobile collaboration concept, we summarised six scenarios and conducted walkthrough sessions. Each scenario focused on how the system mediates group awreness, contribution balance, and shared decision-making across mobile contexts.
+
+Users often struggle to maintain a shared understanding of what individual actions meant. One participant remarked that they were unsure whether swiping “interested” indicated personal perference or a collective decision. Other found it confusing when switching between “confirmed” and “not confirmed” states. Future versions should introduce explicit stage markers  markers like “Exploring”, “Agreed”
+
+We should also keep the system asynchronous but connected. Users appreciated flexibility to participate at their own pace. One session shows that “Requiring everyone to be online at the same time seemed unnecessary”. Coordination often occurs across time rather than in real life in the social nature of mobil interaction. Future iterations could implement phase-based asynchronous workflows that maintain awareness of group progress and support individual autonomy.
+
+Users might need stronger social presence and awareness. The first scenario shows that early stages of planning might make users feel “lonely”, which reduces emotional engagement and the sense of collaboration. Users want to see what teammates had selected or how others reacted. We could integrate social indicators (e.g., avatars, reactions, small activity dots), which could foster a feeling of co-presence without introducing social pressure.
+
+The current agreement logic is also perceived as too rigid. According to scenario 3 walkthrough, “The ‘everyone-must-agree’ rule felt fair but sometimes restrictive”. This kind of consent might slow planning progress unnecessarily. We might consider a more flexible consensus mechanisms that still prserve fairness. Future development could visualise degrees of agreement (e.g. “3 of 4 agreed”) to sustain momentum.
+
+The trip summary is a great concept for users to share their interesting experience, but current form is static and impersonal. “I would be amazing to have a route replay feature”, this comment reveal that users might want a richer, participatory reflection. We could reframe the summary as an interactive storytelling feature, which would strengthen shared group memory and motivation to share journeys socially.
