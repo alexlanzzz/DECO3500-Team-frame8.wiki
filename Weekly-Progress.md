@@ -294,13 +294,13 @@ Allowing users to add their own comments or notes here only feels natural, and I
 
 ### Scenario 5
 **Feedback:**
-1.Clear Trip Structure through Time Labels
+1. Clear Trip Structure through Time Labels
 I like how the map clearly shows all planned destinations with time labels. It gives me a strong sense of structure — I can easily see where I am in the trip and what’s coming next.
-2.Reduced Anxiety through Live Teammate Avatars
+2. Reduced Anxiety through Live Teammate Avatars
 The live teammate avatars are really helpful. When we are not together, I can still see where everyone is, which makes me feel less anxious and more connected. I can easily find them after we finished different scenes and want to gather together again. Also we won’t be afraid of getting lost anymore. 
-3.Natural Integration of Chat and Map
+3. Natural Integration of Chat and Map
 The chat overlay works okay with the map, it feels natural to send a message while seeing everyone’s positions, I don’t need to get out to another chating app to send message to my friends. However, I think I might prefer chating in daily chating apps, rather than in this map page. And the only need of chating in this map page might be just seeing where each other are at, but chatting here might not be neccessary.
-4.Limited Usefulness of Route Filters
+4. Limited Usefulness of Route Filters
 The filters for “Fastest Route”, “Scenic Route”, and “Free Route” look nice, but I didn’t find them very useful during the trip. When I’m in a hurry or I don’t know whether I have time for the next stop, I don’t really have time to switch between route types. And I might not know how to take buses there, or drive a more scenic route. I prefer to get to next stop faster and on time.
 5. Need for Travel Mode and Timing Support
 In real travel situations, I might feel stressed about timing — for example, if I’m behind schedule or don’t know which bus to take to the next location. Having the route visible helps, but I would also want some travel mode suggestions or timing guidance.
@@ -312,10 +312,10 @@ In real travel situations, I might feel stressed about timing — for example, i
 
 ### Scenario 6
 **Feedback**
-I really like the idea of having a final summary — it gives a nice sense of closure after the trip. Being able to share it on social media makes it feel more complete and meaningful.
-It looks like a static dashboard right now. May be a vertical scroll where things animate as I move down the page, or a left/right swipe to flip through would be better.
-It would be amazing to have a route replay feature, where the route line moves across the map showing all the places we’ve been, it kind of lika Google Maps Timeline. I think that would look really cool, and honestly, that kind of visual might motivate me to share it on social media.
-Yeah, I’d also appreciate having more control over what gets shared, just like I can select which section to show in Apple Health.
+1. I really like the idea of having a final summary — it gives a nice sense of closure after the trip. Being able to share it on social media makes it feel more complete and meaningful.
+2. It looks like a static dashboard right now. May be a vertical scroll where things animate as I move down the page, or a left/right swipe to flip through would be better.
+3. It would be amazing to have a route replay feature, where the route line moves across the map showing all the places we’ve been, it kind of lika Google Maps Timeline. I think that would look really cool, and honestly, that kind of visual might motivate me to share it on social media.
+4. Yeah, I’d also appreciate having more control over what gets shared, just like I can select which section to show in Apple Health.
 Once the 10 selection is completed, the page doesn’t jump to the bottom for me to click the next step, which makes me confused.
 It’s great that I can see the list below, so that I can decide other activities based on that.
 
