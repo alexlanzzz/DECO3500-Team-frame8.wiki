@@ -160,36 +160,48 @@ All core system functions have been implemented and integrated successfully. The
 This week we conducted CoTrip Walkthrough Evaluation. The aim was to assess the social and mobile concepts in our prototype, especially how well our prototype supports collaboration, communication, and decision-making in mobile context.
 
 ### Scenario 1 — Individual Preference Selection (Swiping Cards)
-**Goal: **Observe how users interpret personal progress before collaboration begins.
-**Setup: **Participant swipes through cards to pick preferred destinations.
+**Goal:** Observe how users interpret personal progress before collaboration begins.
+
+**Setup:** Participant swipes through cards to pick preferred destinations.
+
 **Prompt:**
 “Please swipe through and select a few places you’d like to visit. Imagine that your teammates are doing the same thing separately right now.”
+
 **Follow-up Questions (optional):**
 “If the system displayed your teammates’ selected spots before you begin, would that make it easier to coordinate or bias your own choices?”
 “Would you want to see others’ choices in real time, or later as a summary?”
 
 ### Scenario 2 — Choose Activity (Visible Collaboration Point)
-**Goal: **Evaluate awareness and coordination through synchronous visibility.
-**Setup: **Show activity-selection page where the user can see teammate icons and progress (e.g., “Friend D + You”).
+**Goal:** Evaluate awareness and coordination through synchronous visibility.
+
+**Setup:** Show activity-selection page where the user can see teammate icons and progress (e.g., “Friend D + You”).
+
 **Prompt:**
 “Now it’s your turn to choose an activity. You can see that your teammate has already selected one.”
+
 **Follow-up Questions (optional):**
 “Would seeing your teammate’s progress earlier make the experience feel more collaborative, or more competitive?”
 “When you see that your teammate has already made a choice, how does that make you feel — more motivated, or more pressured?”
 
 ### Scenario 3 — Agreement Page (Conflict & Confirmation)
-**Goal: **Test how users identify and resolve asynchronous disagreements.
-**Setup: **Show Agreement screen with “Confirmed” and “Not Confirmed” tabs.
+**Goal:** Test how users identify and resolve asynchronous disagreements.
+
+**Setup:** Show Agreement screen with “Confirmed” and “Not Confirmed” tabs.
+
 **Prompt:**
 “Imagine you just logged in and saw these updates from your teammates. Please go through the items and decide what you’d like to confirm, reject, or comment on.”
+
 **Follow-up Questions (optional):**
 “Do you feel that the everyone-must-agree rule helps your team collaborate better, or does it make decision-making slower or more complicated? What’s your thought?”
 
 ### Scenario 4 — Reviewing Plan History (Version Awareness)
 **Goal:** Understand whether users can reconstruct the evolution of a shared plan.
-**Setup: **Show the Travel Plan History panel
+
+**Setup:** Show the Travel Plan History panel
+
 **Prompt:**
 “You open the trip plan and notice there’s a new version. Explore the history and try to understand what changed.”
+
 **Follow-up Questions (optional):**
 “When you see this version history, does it make you feel more aware of your teammates’ activities — or more confused about what’s going on?”
 “Does this kind of ‘activity trace’ make you feel closer to your teammates, or more detached?”
@@ -197,19 +209,25 @@ This week we conducted CoTrip Walkthrough Evaluation. The aim was to assess the 
 
 ### Scenario 5 — Map & Chat (Location + Presence Awareness)
 **Goal:** Evaluate how spatial context and communication integrate.
-**Setup: **Show map with teammate avatars and open the chat overlay.
+
+**Setup:** Show map with teammate avatars and open the chat overlay.
+
 **Prompt:**
 “Imagine your teammate is currently in Brisbane and has just sent this message. Please respond or take any action you think is appropriate.”
+
 **Follow-up Questions (optional):**
 “How does seeing your teammate’s live location or movement make you feel — more connected, or more monitored?”
 “Would you want to keep this kind of real-time visibility on all the time, or only in specific situations?”
 “If you were travelling in different cities, how might this feature change the way you coordinate?”
 
 ### Scenario 6 — Trip Summary & Sharing (Social Visibility & Audience Awareness)
-**Goal: **To explore how users perceive social visibility, self-presentation, and audience boundaries when sharing collaborative trip summaries on social platform or with friends.
-**Setup: **Show the summary screens, and click the share button.
+**Goal:** To explore how users perceive social visibility, self-presentation, and audience boundaries when sharing collaborative trip summaries on social platform or with friends.
+
+**Setup:** Show the summary screens, and click the share button.
+
 **Prompt:**
 “These are automatically generated trip summaries from your journey. The summary can be shared.”
+
 **Follow-up Questions (optional):**
 “What motivates you to share (or not share) these summaries?”
 “Would you prefer to have control over what is included before sharing?”
@@ -218,7 +236,7 @@ This week we conducted CoTrip Walkthrough Evaluation. The aim was to assess the 
 “Throughout the trip-planning process, did you feel that your personal preferences were acknowledged and respected by the system and by your teammates’ actions?”
 
 ## Here is the feedback for our prototype
-### scenario 1
+### Scenario 1
 **feedback：**
 **1. Lack of Clarity on Selection Purpose**
 * Observation: The user was initially confused about the goal of the selection process. The header says "Brisbane," but the first card was a specific "Sunnybank Hotel."
