@@ -224,12 +224,15 @@ This week we conducted CoTrip Walkthrough Evaluation. The aim was to assess the 
 * Observation: The user was initially confused about the goal of the selection process. The header says "Brisbane," but the first card was a specific "Sunnybank Hotel."
 * User's Thought Process: "What am I selecting right now? Am I choosing the final hotel for our Brisbane trip? Or am I just indicating a preference for a type or style of place, which the system will use to make a final recommendation later?"
 * Suggestion: Implement clearer subheadings to manage user expectations. For example, adding a title like "Choose potential stays" or "What's your accommodation style?" would provide much-needed context for the user.
+
 **2. Unclear UI Interactivity and Missing Features**
 * Non-Clickable Labels: The user attempted to tap the "Not interested" and "Interested" text labels at the bottom of the screen, assuming they were buttons. They discovered the labels are purely informational text, which was not immediately obvious.
 * No "Undo" Function: The user expressed significant concern about making a mistake. "What if I accidentally swipe the wrong way on a place I love?" The lack of an Undo button for an irreversible action like this creates anxiety and lowers user confidence. Adding this feature would provide a crucial safety net.
+
 **3. Abrupt Content Transitions and Confusing Wording**
 * No Category Indication: The user felt disoriented when the card content suddenly switched from hotels to restaurants without any transition or warning. This created confusion: "Are we choosing food now? How many are we supposed to pick? What category is next after this?"
 * Misleading Confirmation Text: In a group travel context, the confirmation text "Added to your trip" feels too definitive and authoritative. It made the user feel as though their single swipe was making a final decision for the entire group, which created pressure and a hesitation to swipe "Interested."
+
 **4. Lack of Social Context and Group Dynamics**
 * An Isolated Experience: The user felt the process was "lonely" because it lacked any social element. They were unable to see their friends' choices or preferences.
 * Desire for Social Cues: The user strongly wished for features that would show social context, such as a small indicator on the card saying, "3 of your friends also liked this." This would make the experience more engaging and collaborative.
@@ -237,7 +240,7 @@ Strong Opposition to Pre-Selection Bias: The user was adamant that they should n
 * Reasoning: "If I see that my friends have all picked an expensive option, I might feel social pressure to agree with them to avoid being the odd one out, even if I personally prefer a cheaper alternative."
 * Ideal Flow: The user proposed a "Blind Vote First, Reveal Second" model. Each person should first go through the selection process independently and without bias. Afterward, the app should present a summary page that highlights the overlaps and common preferences among the group. This allows for honest individual input followed by effective group collaboration.
 
-** (What to Keep and Build Upon)**
+**What to Keep and Build Upon**
 * Intuitive Core Interaction: The swipe-left/swipe-right mechanic requires zero learning curve. It's fast, fluid, and satisfying.
 * Visual-First Design: Prioritizing large images is the right choice. It allows for quick, emotional decision-making, which is perfect for this stage of planning.
 * Clear Progress Indicator: The "X/20" counter is a small but critical feature that manages user expectations and motivates them to complete the task.
