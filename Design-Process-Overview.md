@@ -1,5 +1,4 @@
 # Cotrip Design Process Overview
----
 
 ## Conference Poster & Promotional Material
 - **Poster (A1)**: `[Insert poster link or upload path]`
@@ -95,11 +94,11 @@ Each member contributed across research, design, development, and evaluation, wi
 
 | **Team Member** | **Primary Roles** | **Key Contributions** |
 |------------------|-------------------|------------------------|
-| **[Name A]** |  *Project Lead & Frontend Developer* | Coordinated project direction and documentation. Implemented React components (`JourneyMap`, `TodoList`, `DestinationSelection`) and handled localStorage data logic. Managed GitHub repo and Wiki deployment. |
-| **[Name B]** |  *UX/UI Designer* | Designed low- and mid-fidelity prototypes in Figma. Created interaction flows for swipe-based voting and shared map views. Defined visual language and UI component library. |
-| **[Name C]** |  *User Researcher & Evaluator* | Conducted contextual inquiries, interviews, and diary studies. Synthesised user insights through affinity mapping and contributed to evaluation report and usability testing. |
-| **[Name D]** |  *Backend & Technical Support* | Supported local environment setup and data handling logic. Assisted with Google Maps API integration and coordinated testing between front-end builds. |
-| **[Name E]** |  *Content & Promotion Lead* | Developed conference poster, social media promotional materials, and teaser video. Wrote microcopy and onboarding content to ensure tone consistency. |
+| **Haotian Wang** |  *Project Lead & Frontend Developer* | Coordinated project direction and documentation. Implemented React components (`JourneyMap`, `TodoList`, `DestinationSelection`) and handled localStorage data logic. Managed GitHub repo and Wiki deployment. |
+| **Zhuoheng Huang** |  *UX/UI Designer* | Designed low- and mid-fidelity prototypes in Figma. Created interaction flows for swipe-based voting and shared map views. Defined visual language and UI component library. |
+| **Yunze Lan** |  *User Researcher & Evaluator* | Conducted contextual inquiries, interviews, and diary studies. Synthesised user insights through affinity mapping and contributed to evaluation report and usability testing. |
+| **Mertina Xie** |  *Backend & Technical Support* | Supported local environment setup and data handling logic. Assisted with Google Maps API integration and coordinated testing between front-end builds. |
+| **Ernest Liang** |  *Content & Promotion Lead* | Developed conference poster, social media promotional materials, and teaser video. Wrote microcopy and onboarding content to ensure tone consistency. |
 
 > **Collaborative note:** While tasks were distributed, all members participated in ideation workshops and usability testing sessions, ensuring shared ownership of key design decisions.
 
