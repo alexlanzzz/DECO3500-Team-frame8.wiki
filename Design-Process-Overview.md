@@ -1,8 +1,7 @@
 # Cotrip Design Process Overview
 
 ## Conference Poster & Promotional Material
-- **Poster (A1)**: `[Insert poster link or upload path]`
-- **Promotional bundle** (social tiles, teaser reel, stickers): `[Insert shared folder link]`
+<img width="1587" height="2245" alt="aa676d6b826d2475f3f4e0763bae3bf9" src="https://github.com/user-attachments/assets/6e36b18a-0c45-4430-8758-df8a871fa744" />
 
 ## Prototype Access & Usage
 - **Repository**: `https://github.com/<org>/DECO3500-Team-frame8`
